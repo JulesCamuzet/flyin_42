@@ -1,0 +1,7 @@
+venv
+.DS_Store
+__pycache__
+maps.tar.gz
+output.txt
+.python-version
+.mypy_cache
